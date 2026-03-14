@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Navbar */
+.navbar{
+  display:flex;
+  justify-content:space-between; /* links left, logo right */
+  align-items:center;
+  padding:15px 8%;
+  background:white;
+  color:black;
+  position:relative;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo{
+  display:flex;
+  align-items:center;
+  font-size:22px;
+  font-weight:bold;
+  color:#c0392b;
+}
+
+.logo img{
+  width:40px;
+  margin-right:10px;
+}
+
+/* Links */
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:black;
+  text-decoration:none;
+  font-size:16px;
+}
+
+.login-btn{
+  background:orange;
+  padding:8px 16px;
+  border-radius:5px;
+  color:white;
+}
+
+/* Hamburger */
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+  color:black;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:white;
+    flex-direction:column;
+    align-items:center;
+    max-height:0;
+    overflow:hidden;
+    transition: max-height 0.4s ease;
+    z-index:99;
+  }
+
+  .nav-links.active{
+    max-height:500px;
+  }
+
+  .nav-links a{
+    padding:15px 0;
+    color:black;
+  }
+
+  /* Optional: push logo to right in mobile too */
+  .logo{
+    position:absolute;
+    right:15px;
+    top:15px;
+  }
+}
+</style>
+<body>
+   
+
+  <header>
+  <div class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="MithilaLie Logo">
+      <span>MithilaLie</span>
+    </div>
+
+    <div class="menu-toggle">
+      ☰
+    </div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#productss">Shop</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#products">Products</a>
+      <a href="#faq">Faq</a>
+      <a href="#contact">Contact</a>
+      <a href="login.html" class="login-btn">Log off</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Welcome to MithilaLie</h1>
+
+<p>Authentic Mithila Taste & Culture</p>
+
+<button class="shop-btn">Shop Now</button>
+
+</div>
+
+</section>
+
+<section id="productss" class="products">
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="product-container">
+
+<div class="product-card">
+<img src="product-3.png" alt="Til Laddu">
+<h3>Til Laddu</h3>
+<p>₹200 / Box</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="product-1.png" alt="Til Laddu">
+<h3>Mithila Special Laddu</h3>
+<p>₹250 / Box</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="product-2.png" alt="Til Laddu">
+<h3>Sesame Sweet</h3>
+<p>₹220 / Box</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+<section id = "about"class="about">
+
+<div class="about-container">
+
+<div class="about-image">
+<img src="trio.jpeg" alt="MithilaLie Product">
+</div>
+
+<div class="about-text">
+
+<h2>About MithilaLie</h2>
+
+<p>
+MithilaLie is a startup created with the vision of bringing the authentic taste and culture of Mithila to people across India.
+</p>
+
+<p>
+Our journey started with three friends who wanted to share traditional Mithila sweets and handmade products with a wider audience through both online and offline platforms.
+</p>
+
+<p>
+We focus on using pure ingredients, maintaining traditional recipes, and delivering high-quality products that represent the rich heritage of Mithila.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="reviews" class="reviews">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="review-slider">
+
+<div class="review-track">
+
+<div class="review-card">
+<h4>Rahul</h4>
+<p>Very tasty Til Laddu. Authentic Mithila taste.</p>
+<div class="stars">★★★★☆</div>
+</div>
+
+<div class="review-card">
+<h4>Ram</h4>
+<p>Fresh and handmade sweets. Loved it.</p>
+<div class="stars">★★★★☆</div>
+</div>
+
+<div class="review-card">
+<h4>Somya</h4>
+<p>Packaging is very nice and taste is amazing.</p>
+<div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+<h4>Radha</h4>
+<p>Feels like homemade sweets from Mithila.</p>
+<div class="stars">★★★★☆</div>
+</div>
+
+<div class="review-card">
+<h4>Shivam</h4>
+<p>Great quality and quick delivery.</p>
+<div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+<h4>Ankit</h4>
+<p>Very pure ingredients and traditional taste.</p>
+<div class="stars">★★★★☆</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<h2 class="section-title">Why Choose MithilaLie</h2>
+
+<div class="why-container">
+
+<div class="why-card">
+<img src="leaf.jpg" alt="">
+<h3>Pure Ingredients</h3>
+<p>We use only natural and high quality ingredients.</p>
+</div>
+
+<div class="why-card">
+<img src="hand.png" alt="">
+<h3>Handmade</h3>
+<p>All products are handmade with traditional recipes.</p>
+</div>
+
+<div class="why-card">
+<img src="d.jpg" alt="">
+<h3>Fast Delivery</h3>
+<p>Quick and safe delivery across India.</p>
+</div>
+
+<div class="why-card">
+<img src="test.png" alt="">
+<h3>Authentic Taste</h3>
+<p>Experience the real flavor of Mithila.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="products" class="gallery">
+
+<h2 class="section-title">Our Products</h2>
+
+<div class="gallery-container">
+
+<div class="gallery-item">
+<img src="ladu.jpg" alt="">
+</div>
+
+<div class="gallery-item">
+<img src="ladu2.jpeg" alt="MithilaLie Pack">
+</div>
+
+<div class="gallery-item">
+<img src="ladu3.jpeg" alt="Til Laddu Pack">
+</div>
+<!-- 
+<div class="gallery-item">
+<img src="mithila-art.jpg" alt="Mithila Art">
+</div>
+
+<div class="gallery-item">
+<img src="til-laddu-bg.jpg" alt="Til Laddu">
+</div>
+
+<div class="gallery-item">
+<img src="pack1.jpg" alt="Packaging">
+</div> -->
+
+</div>
+
+</section>
+<section id="faq" class="faq">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq-container">
+
+<div class="faq-item">
+<button class="faq-question">What is MithilaLie?</button>
+<div class="faq-answer">
+<p>MithilaLie is a brand that brings authentic Mithila sweets and traditional food products.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Are the sweets handmade?</button>
+<div class="faq-answer">
+<p>Yes, all our sweets are handmade using traditional recipes.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">What ingredients do you use?</button>
+<div class="faq-answer">
+<p>We use high-quality and natural ingredients to maintain authentic taste.</p>
+</div>
+</div>
+
+<!-- <div class="faq-item">
+<button class="faq-question">Do you deliver across India?</button>
+<div class="faq-answer">
+<p>Yes, we provide delivery services across India.</p>
+</div>
+</div> -->
+
+<div class="faq-item">
+<button class="faq-question">How long does delivery take?</button>
+<div class="faq-answer">
+<p>Delivery usually takes 3–5 business days depending on location.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Can I order through WhatsApp?</button>
+<div class="faq-answer">
+<p>Yes, you can easily place your order through our WhatsApp contact.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Do you offer bulk orders?</button>
+<div class="faq-answer">
+<p>Yes, we accept bulk orders for festivals and special occasions.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>Get In Touch</h3>
+
+<p><strong>Phone:</strong> +91 9135029333</p>
+
+<p><strong>Email:</strong> mukesh@gmail.com</p>
+
+<p><strong>Location:</strong> Darbhanga, Bihar</p>
+
+<a href="#" class="whatsapp-btn">
+
+<img src="" class="whatsapp-icon">
+
+Order on WhatsApp
+
+</a>
+
+</div>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h2>MithilaLie</h2>
+<p>Authentic Mithila sweets made with love and traditional recipes.</p>
+</div>
+
+<div class="footer-box">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-box">
+<h3>Contact</h3>
+<p>📍 Bihar, India</p>
+<p>📞 +91 9135029333</p>
+<p>✉ mithilalie@gmail.com</p>
+<p>💬 WhatsApp Available</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 MithilaLie | All Rights Reserved</p>
+</div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
